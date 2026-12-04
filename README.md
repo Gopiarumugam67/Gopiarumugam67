@@ -31,12 +31,12 @@ Open to **AI/ML Engineer** and **Software Development Engineer** fresher roles i
 
 | Project | What it does | Stack | Links |
 |---|---|---|---|
-| **Deepfake Media Detection System** | Detects manipulated images and videos with swappable backbones (Xception, EfficientNet-B0, ResNet50, ViT-Base), full train → evaluate → infer pipeline, and unit tests | PyTorch, OpenCV, Streamlit | [Code](https://github.com/Gopiarumugam67/REPO) · [Demo](#) |
-| **FraudShield AI** | Production-style fraud detection platform: REST API, batch predictions, SHAP explanations, containerized deployment, Pytest coverage | FastAPI, XGBoost, LightGBM, SHAP, Docker | [Code](https://github.com/Gopiarumugam67/REPO) · [Demo](#) |
-| **TransactionFlow** | Transaction-processing backend with idempotency, retries, and failure recovery; designed for 100 req/s at p95 < 200 ms | Java 21, Spring Boot, PostgreSQL, RabbitMQ | [Code](https://github.com/Gopiarumugam67/REPO) |
-| **Credit Card Fraud Detection** | Imbalanced-data classifier reaching **96% recall** on fraud cases | Scikit-learn, imbalanced-learn | [Code](https://github.com/Gopiarumugam67/REPO) |
-| **GAN Image Synthesis** | Generates synthetic images with a GAN trained from scratch | TensorFlow, Keras | [Code](https://github.com/Gopiarumugam67/REPO) · [Demo](#) |
-| **Real-Time Attention Assistant** | Tracks attention in real time to support neurodivergent users | TensorFlow, MediaPipe, Streamlit | [Code](https://github.com/Gopiarumugam67/REPO) |
+| **Deepfake Media Detection System** | Detects manipulated images and videos with swappable backbones EfficientNet-B0, full train → evaluate → infer pipeline, and unit tests | PyTorch, OpenCV, Streamlit | [Code](https://github.com/Gopiarumugam67/Deepfake-Detection-System) ·|
+| **FraudShield AI** | Production-style fraud detection platform: REST API, batch predictions, SHAP explanations, containerized deployment, Pytest coverage | FastAPI, XGBoost, LightGBM, SHAP, Docker | [Code](https://github.com/Gopiarumugam67/FraudShield-AI
+) ·|
+| **TransactionFlow** | Transaction-processing backend with idempotency, retries, and failure recovery; designed for 100 req/s at p95 < 200 ms | Java 21, Spring Boot, PostgreSQL, RabbitMQ | [Code](https://github.com/Gopiarumugam67/) |
+| **GAN Image Synthesis** | Generates synthetic images with a GAN trained from scratch | TensorFlow, Keras | [Code](https://github.com/Gopiarumugam67/) ·|
+| **Real-Time Attention Assistant** | Tracks attention in real time to support neurodivergent users | TensorFlow, MediaPipe, Streamlit | [Code](https://github.com/Gopiarumugam67/) |
 
 ---
 
