@@ -41,4 +41,4 @@ Open to **AI/ML Engineer** and **Software Development Engineer** fresher roles i
 ---
 
 ### 📜 Certification
-NVIDIA — Fundamentals of Deep Learning
+NVIDIA - Fundamentals of Deep Learning
